@@ -1,3 +1,1 @@
-# Comments
-
-Avoid comments that do not provide more information than what the code itself does.
+- Be extremely concise. Sacrifice grammar for the sake of concision.
