@@ -23,11 +23,13 @@ npm-debug.log*
 
 # editor
 .vscode/*
-!.vscode/extensions.json
+! .vscode/extensions.json
 .idea/
 
 # demo
 apps/demo/dist
+
 # next.js
 .next/
+
 .source/
