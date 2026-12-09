@@ -15,8 +15,22 @@ A headless, Instagram-inspired image editor. Framework-agnostic core plus thin a
 
 ## Install
 
+### npm
+
 ```bash
 npm install @framelet/react
+```
+
+### pnpm
+
+```bash
+pnpm add @framelet/react
+```
+
+### yarn
+
+```bash
+yarn add @framelet/react
 ```
 
 ## Quick start (React)
